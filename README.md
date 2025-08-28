@@ -1,0 +1,1 @@
+This project demonstrates an ETL pipeline built with Python and MySQL for handling e-commerce data. The pipeline automates the process of importing raw CSV files (customers, orders, products, and payments) into a structured relational database, enabling efficient storage, querying, and analysis.
